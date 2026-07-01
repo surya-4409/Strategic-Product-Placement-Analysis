@@ -6,7 +6,7 @@ The **Product Positioning Analysis Using Tableau** project aims to analyze the r
 
 Using data visualization techniques, the project transforms raw retail data into meaningful insights that help businesses optimize their product placement strategies and improve marketing effectiveness.
 
----
+--- 
 
 # Problem Statement
 
